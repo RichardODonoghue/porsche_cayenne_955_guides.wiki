@@ -10,10 +10,11 @@
 3. Click on **17 - Instruments**
 4. Click on **10 - Adaption**
 5. Open the following channels and set the following values. (To apply changes you will need to click **Test** followed by **Save**)
-> Channel 40 -> 0
-> Channel 41 -> 0
-> Channel 43 -> 100
-> Channel 44 -> 365
+
+*** Channel 40 -> 0
+*** Channel 41 -> 0
+*** Channel 43 -> 100
+*** Channel 44 -> 365
 6. Remove the key and then reinsert. 
 
 The service warning should now be reset.
