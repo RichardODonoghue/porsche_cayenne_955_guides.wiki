@@ -3,6 +3,8 @@
 * VCDS Software and Hex V2 USB to OBD2 interface (Can be purchased from https://www.ross-tech.com/)
 * soldered heatshrink
 * Electrical tape or heatshrink
+* Heat gun or lighter
+* Wire cutters and strippers
 * OBD2 extension cable (https://www.amazon.com.au/Duttek-Extension-16-pin-Scanners-Equipment/dp/B0CGHDVNKV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.P6956awEueuvq6YlfEAP7_38MiRUaTSX_u3L0rYbPbjkqdrNlkhEUCiJAht3RiHu9TblNugHy_hJzMMNNQhctbDUEj5Y2qun-hhbHbuAOc7OP0yLOt7R03JabwK1e3k0VTlmCfWF3tLzFS-Gk-VG9_YzIne9TawOsRh5uHFpICD1CGz3u2GSeSTJ7h6P3FrEAvenT_lQEVPvIeJQhuU8J9nhw1l2NaxhZSj2gPqwdqN2C9_Q1ZihFKs43r6KUpPYbrTuyDY8-1pvUbcC53W9eIszQrM9R81hswbKT6St9xg.5gYTuwPXi1SnjsS4G60WaFLLXc1WVez-QKE3Or_kAJI&dib_tag=se&keywords=obd2%2Bextension%2Bcable&qid=1712866336&sr=8-5&th=1)
 
 ## Making a VCDS adapter for your car
